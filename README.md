@@ -8,6 +8,12 @@
 
 <hr />
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/luong-nguyen-760a142a6/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<hr />
+
 <h3>🚀 Projects</h3>
 
 - **[Startup Funding Predictor](https://github.com/luong-duy-nguyen/StartUp-Funding-Predictor)** (group project): a random forest trained on 31,318 Crunchbase startups to predict total funding (test R² 0.45), plus a fine-tuned GLiNER model that pulls deal facts out of funding news (F1 0.99). [Live app](https://startup-funding-predictor.streamlit.app/)
