@@ -8,15 +8,13 @@
 
 <hr />
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-
-<hr />
-
 <h3>🚀 Projects</h3>
 
+- **[Startup Funding Predictor](https://github.com/luong-duy-nguyen/StartUp-Funding-Predictor)** (group project): a random forest trained on 31,318 Crunchbase startups to predict total funding (test R² 0.45), plus a fine-tuned GLiNER model that pulls deal facts out of funding news (F1 0.99). [Live app](https://startup-funding-predictor.streamlit.app/)
+- **[Unicorn Valuation Model](https://github.com/luong-duy-nguyen/Unicorn-Startup-Valuation-Model):** a random forest that estimates valuations for 1,074 startups worth $1B+ (test R² 0.44). [Live app](https://unicorn-startup-valuation.streamlit.app/)
 - **AI Agent Ecosystem:** a multi-agent system in Claude Code. Its Deal Scout agent screens pre-seed and seed funding news against a VC fund's thesis, then passes top deals to an agent that drafts investment memos.
-- **Startup Funding Predictor:** a random forest trained on 31,318 Crunchbase startups to predict total funding (test R² 0.45), with a Streamlit app for benchmarking raises by sector.
-- **Unicorn Valuation Model:** a random forest that estimates valuations for 1,074 startups worth $1B+ (test R² 0.44), deployed as a Streamlit app.
+- **[Telecom Customer Segmentation & Churn](https://github.com/luong-duy-nguyen/Telecom-Customer-Segmentation-and-Churn):** KMeans, DBSCAN and hierarchical clustering on 3,150 telecom customers; light users churn at 24.8% vs under 1% for heavy users, and a 3-level decision tree reproduces the segments with 97.3% accuracy.
+- **[Neural Networks in PyTorch](https://github.com/luong-duy-nguyen/Neural-Networks-in-PyTorch):** regression and image-classification networks, plus FinBERT sentiment scoring of VC news headlines.
 
 <h3>💼 Experience</h3>
 
